@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Top</title>
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>
+        <img src="assets/logo.svg" alt="The Top" />
+      </h1>
+      <form>
+        <span class="imdb">IMDB</span>
+        <span class="metascore">MetaScore</span>
+        <select>
+          <option value="imdb">IMDB</option>
+          <option value="metascore">Metascore</option>
+          <option value="year">Year</option>
+          <option value="title">Title</option>
+          <option value="difference">Difference</option>
+        </select>
+      </form>
+    </header>
+    <svg></svg>
+    <script src="js/d3.min.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/the-top.js"></script>
+  </body>
+</html>

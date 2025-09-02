@@ -1,0 +1,89 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+
+:root {
+  --background: #ffffd0;
+  --text-color: #111118;
+  --imdb: #e4160d;
+  --metascore: #177a7d;
+  --highlight: rgba(0, 0, 0, 0.05);
+}
+body {
+  font-family: "Space Mono", monospace;
+  line-height: 1.5;
+  font-size: 18px;
+  color: var(--text-color);
+  background-color: var(--background);
+  margin: 40px auto;
+  max-width: 960px;
+}
+
+header {
+  display: flex;
+  padding: 24px;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--background);
+  border-bottom: 3px solid var(--text-color);
+  position: sticky;
+  top: 0;
+}
+
+span {
+  margin: 0 10px 0 0;
+}
+
+span.imdb {
+  color: var(--imdb);
+}
+
+span.metascore {
+  color: var(--metascore);
+}
+
+text {
+  dominant-baseline: middle;
+}
+
+text.title {
+  font-weight: 700;
+}
+
+circle.imdb {
+  fill: var(--imdb);
+}
+
+circle.metascore {
+  fill: var(--background);
+  stroke: var(--metascore);
+  stroke-width: 3px;
+}
+
+path.imdb {
+  fill: none;
+  stroke-width: 3px;
+  stroke: var(--imdb);
+}
+
+path.metascore {
+  fill: none;
+  stroke-width: 3px;
+  stroke: var(--metascore);
+}
+
+rect.background {
+  fill: var(--highlight);
+  opacity: 0;
+  transition: opacity 0.25s;
+}
+
+g.movie:hover rect.background {
+  opacity: 1;
+}
+
+g.movie:hover {
+  cursor: pointer;
+}
+
+path.area {
+  fill: var(--highlight);
+}
