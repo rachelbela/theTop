@@ -10,8 +10,7 @@ const scoreScale = d3.scaleLinear()
     .range([480,900])
 
 svg
-    .attr("height",40 * data.length)
-    .attr("width",960)
+    .attr("viewbox",`0 0 960 ${40 * data.length}`)
 
 const imdbLine = d3.line()
     .x((d,i)=>{return scoreScale(d.imdb)})
